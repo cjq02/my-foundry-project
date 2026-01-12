@@ -6,9 +6,8 @@ out/
 lib/
 
 # Ignores development broadcast logs
-!/broadcast
-/broadcast/*/31337/
-/broadcast/**/dry-run/
+# !/broadcast
+/broadcast
 
 # Docs
 docs/
@@ -16,6 +15,7 @@ docs/
 # Dotenv files
 .env
 .env.*
+!.env.example
 
 # System files
 .DS_Store
