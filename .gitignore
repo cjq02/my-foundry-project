@@ -2,6 +2,9 @@
 cache/
 out/
 
+# Dependencies
+lib/
+
 # Ignores development broadcast logs
 !/broadcast
 /broadcast/*/31337/
@@ -10,5 +13,13 @@ out/
 # Docs
 docs/
 
-# Dotenv file
+# Dotenv files
 .env
+.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
